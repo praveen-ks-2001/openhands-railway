@@ -1,0 +1,12 @@
+.git
+.gitignore
+.dockerignore
+.env
+.env.*
+!.env.example
+README.md
+*.md
+node_modules
+__pycache__
+*.pyc
+.DS_Store
